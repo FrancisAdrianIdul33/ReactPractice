@@ -1,0 +1,59 @@
+/* Home.css */
+
+/* General IonItem styling */
+ion-item {
+  --background: #f8faff; /* light bluish background */
+  --border-color: #d0d7e2;
+  border-radius: 12px;
+  margin: 8px 0;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+ion-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Label Styling */
+ion-label {
+  color: #007bff; /* blue labels */
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* General text inside labels */
+ion-label,
+ion-label p {
+  color: black; /* paragraph text black */
+}
+
+/* Headings */
+ion-label h1,
+ion-label h2,
+ion-label h3 {
+  margin: 4px 0;
+  font-weight: 700;
+  color: #007bff; /* headings blue */
+}
+
+ion-label h1 {
+  font-size: 1.5rem;
+}
+
+ion-label h2 {
+  font-size: 1.3rem;
+}
+
+ion-label h3 {
+  font-size: 1.1rem;
+}
+
+/* Wrapping and ellipsis control */
+ion-label.ion-text-nowrap {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
